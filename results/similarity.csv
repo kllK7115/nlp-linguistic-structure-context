@@ -1,0 +1,5 @@
+method,utterance,I1,I2,I3,best
+word_overlap,U1,0.000000,0.250000,0.333333,I3
+word_overlap,U2,0.000000,0.285714,0.400000,I3
+word_overlap,U3,0.000000,0.000000,0.000000,I1 | I2 | I3
+word_overlap,U3_with_context,0.000000,0.166667,0.200000,I3
